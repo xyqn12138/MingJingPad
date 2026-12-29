@@ -1,18 +1,26 @@
 # MingJingPad · 明镜江湖行手柄 MOD
 
-适用于 Windows x64 的非官方手柄模组，支持菜单导航、战斗、角色配置、烹饪和东厨烧烤小游戏。需要自行安装《明镜江湖行》。
+适用于 Windows x64 的非官方手柄模组，支持菜单导航、战斗、角色配置、烹饪、东厨烧烤小游戏及商店/背包快捷操作。需要自行安装《明镜江湖行》。
 
-**[下载 v1.3.6 安装包](https://github.com/xyqn12138/MingJingPad/releases/download/v1.3.6/MingJingPad-v1.3.6-win-x64.zip)** · [版本说明](https://github.com/xyqn12138/MingJingPad/releases/tag/v1.3.6)
+**[下载 v1.3.7 安装包](https://github.com/xyqn12138/MingJingPad/releases/download/v1.3.7/MingJingPad-v1.3.7-win-x64.zip)** · [版本说明](https://github.com/xyqn12138/MingJingPad/releases/tag/v1.3.7)
 
 ## 首次安装
 
-1. 退出游戏，备份存档，解压下载的 `MingJingPad-v1.3.6-win-x64.zip`。
+1. 退出游戏，备份存档，解压下载的 `MingJingPad-v1.3.7-win-x64.zip`。
 2. 在 Steam 库中右键游戏，选择「管理 → 浏览本地文件」，找到 `MingJing.exe` 所在目录。
 3. 将 `winhttp.dll`、`doorstop_config.ini` 和整个 `MingJingPad` 文件夹复制到该目录，连接手柄后启动游戏。
 
 如果已有同名文件或安装了其他加载器，请先检查兼容性，避免直接覆盖。升级时请先用旧版的 `Uninstall.ps1` 卸载，再安装新版。脚本安装、卸载和完整按键表请参阅压缩包内的 `README.md`。
 
+## v1.3.7 更新内容
+
+- 剧情对话：隐藏对白弹窗后，按 `A` 或 `B` 可重新拉起对白，再按 `A` 继续下一句。
+- 背包：新增 `Y` 键快捷使用消耗品（按物品与弹窗状态动态提示）；修复选中物品后偶现无法聚焦「使用」按钮的问题。
+- 商店购买确认：默认选中「是」，支持十字键 / 左摇杆在「是 / 否」间切换，`A` 执行当前选中项，`B` 取消，`LB / RB` 调整数量。
+
 ## 常用按键
 
 - 角色配置：用方向键选中左栏，按 A 切换武学、心法或装备。LB / RB 在武学页切换六种武器，在装备页切换武器和饰品。LT / RT 切换角色。
+- 背包：选中消耗品后自动聚焦「使用」按钮，也可直接按 Y 快捷使用。
+- 商店购买确认：默认选中「是」，十字键 / 左摇杆切换「是 / 否」，A 执行选中项，B 取消，LB / RB 调整数量。
 - 东厨烧烤：方向键选择位置，LT / RT 换料，LB / RB 切换烤串。按 A 放串或翻面，长按 A 移位。X 上盘或调味，Y 提交，长按 B 丢弃。View 查看订单，Menu 退出，R3 切换自由光标。
